@@ -1113,14 +1113,29 @@ final class SeoToolkit extends Page {
 					View::empty_state( __( 'Enter a URL of this site.', 'llm-pulse' ) );
 					return;
 				}
-				$res = wp_safe_remote_get(
-					$url,
-					array(
-						'timeout'     => 15,
-						'redirection' => 3,
-						'sslverify'   => apply_filters( 'https_local_ssl_verify', false ), // phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedHooknameFound -- core hook.
-					)
-				);
+				// TLS verification is off for this request to the site itself (core's loopback
+				// filter), so redirects are followed one hop at a time and never off the site.
+				$target = $url;
+				for ( $hop = 0; $hop <= 3; $hop++ ) {
+					$res      = wp_safe_remote_get(
+						$target,
+						array(
+							'timeout'     => 15,
+							'redirection' => 0,
+							'sslverify'   => apply_filters( 'https_local_ssl_verify', false ), // phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedHooknameFound -- core hook.
+						)
+					);
+					$code     = (int) wp_remote_retrieve_response_code( $res );
+					$location = (string) wp_remote_retrieve_header( $res, 'location' );
+					if ( $code < 300 || $code > 399 || '' === $location ) {
+						break;
+					}
+					$target = \WP_Http::make_absolute_url( $location, $target );
+					if ( ! Url::is_own( $target ) ) {
+						View::empty_state( __( 'Enter a URL of this site.', 'llm-pulse' ) );
+						return;
+					}
+				}
 				if ( is_wp_error( $res ) ) {
 					$res = wp_remote_get( $url, array( 'timeout' => 15, 'redirection' => 0 ) ); // Own site on a local address (blocked by the safe variant).
 				}

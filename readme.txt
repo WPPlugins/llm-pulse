@@ -4,7 +4,7 @@ Tags: ai visibility, geo, seo, llms.txt, schema
 Requires at least: 6.3
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -143,10 +143,17 @@ Visitors' data is never sent to LLM Pulse.
 
 == Changelog ==
 
+= 1.0.1 =
+* GEO Writer: importing a result as a draft creates a page only when your role can create pages; otherwise it creates a post.
+* SEO toolkit: the page inspector follows redirects one step at a time and stops when one leads off your site.
+
 = 1.0.0 =
 * First release: AI visibility reports, AI citations per post, the block editor sidebar, GEO Writer, recommendations, technical GEO and GEO audits, AI crawler and referral tracking, WooCommerce, webhooks, the SEO and GEO toolkit with its traffic light and importers, blocks, WP-CLI and five translations.
 
 == Upgrade Notice ==
+
+= 1.0.1 =
+Security hardening for GEO Writer imports and the SEO page inspector.
 
 = 1.0.0 =
 First release.

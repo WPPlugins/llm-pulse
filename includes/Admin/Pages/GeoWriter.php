@@ -356,8 +356,14 @@ final class GeoWriter extends Page {
 		}
 		$id   = sanitize_text_field( (string) $post['id'] );
 		$task = Api::fresh( '/intelligence_tasks/' . rawurlencode( $id ) );
-		$type = sanitize_key( Actions::text( $post, 'post_type' ) );
-		$new  = Importer::create_draft( $task, in_array( $type, array( 'post', 'page' ), true ) ? $type : 'post' );
+		$type   = sanitize_key( Actions::text( $post, 'post_type' ) );
+		$type   = in_array( $type, array( 'post', 'page' ), true ) ? $type : 'post';
+		$object = get_post_type_object( $type );
+		if ( ! $object || ! current_user_can( $object->cap->create_posts ) ) {
+			// Only a type the user may create themselves, as the REST import does.
+			$type = 'post';
+		}
+		$new = Importer::create_draft( $task, $type );
 		if ( is_wp_error( $new ) ) {
 			Notices::flash( 'error', $new->get_error_message() );
 			return null;

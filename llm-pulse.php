@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       LLM Pulse
  * Description:       Track, understand and improve how ChatGPT, Perplexity, Gemini, Google AI Overviews and other AI assistants talk about your brand, right inside WordPress: AI visibility dashboards, prompts, answers, citations of your own posts, GEO Writer, recommendations, llms.txt, GEO audits, AI crawler and referral tracking, WooCommerce product optimization and more.
- * Version:           1.0.0
+ * Version:           1.0.1
  * Requires at least: 6.3
  * Requires PHP:      7.4
  * Author:            LLM Pulse
@@ -17,7 +17,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'LLMPULSE_VERSION', '1.0.0' );
+define( 'LLMPULSE_VERSION', '1.0.1' );
 define( 'LLMPULSE_FILE', __FILE__ );
 define( 'LLMPULSE_DIR', plugin_dir_path( __FILE__ ) );
 define( 'LLMPULSE_URL', plugin_dir_url( __FILE__ ) );
