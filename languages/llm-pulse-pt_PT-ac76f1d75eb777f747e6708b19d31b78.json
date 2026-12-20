@@ -1,0 +1,157 @@
+{
+    "translation-revision-date": "2026-11-22 19:00+0000",
+    "generator": "WP-CLI\/2.12.0",
+    "source": "assets\/js\/editor.js",
+    "domain": "messages",
+    "locale_data": {
+        "messages": {
+            "": {
+                "domain": "messages",
+                "lang": "pt_PT",
+                "plural-forms": "nplurals=2; plural=(n != 1);"
+            },
+            "Open in LLM Pulse": [
+                "Abrir no LLM Pulse"
+            ],
+            "Position": [
+                "Posi\u00e7\u00e3o"
+            ],
+            "No AI crawler visited this page yet.": [
+                "Ainda nenhum rastreador de IA visitou esta p\u00e1gina."
+            ],
+            "No visit from an AI assistant yet.": [
+                "Ainda n\u00e3o h\u00e1 visitas de assistentes de IA."
+            ],
+            "AI readiness of this page: %s\/10": [
+                "Prepara\u00e7\u00e3o desta p\u00e1gina para IA: %s\/10"
+            ],
+            "Priority updates": [
+                "Atualiza\u00e7\u00f5es priorit\u00e1rias"
+            ],
+            "Instructions for GEO Writer (optional)": [
+                "Instru\u00e7\u00f5es para o GEO Writer (opcional)"
+            ],
+            "Analyze again": [
+                "Analisar novamente"
+            ],
+            "AI citations": [
+                "Cita\u00e7\u00f5es de IA"
+            ],
+            "Publish this page to see how AI assistants cite it.": [
+                "Publique esta p\u00e1gina para ver como os assistentes de IA a citam."
+            ],
+            "Citation Rate": [
+                "Taxa de cita\u00e7\u00f5es"
+            ],
+            "Citing Responses": [
+                "Respostas que citam"
+            ],
+            "LLM Pulse could not complete the request.": [
+                "O LLM Pulse n\u00e3o conseguiu concluir o pedido."
+            ],
+            "No AI answer has cited this page in the last 90 days.": [
+                "Nenhuma resposta de IA citou esta p\u00e1gina nos \u00faltimos 90 dias."
+            ],
+            "Optimize it below, or check which prompts it should answer on the Prompts page.": [
+                "Otimize-a abaixo ou veja a que prompts deve responder na p\u00e1gina Prompts."
+            ],
+            "Last cited %s.": [
+                "\u00daltima cita\u00e7\u00e3o %s."
+            ],
+            "No citing prompts yet.": [
+                "Ainda n\u00e3o h\u00e1 prompts que citem esta p\u00e1gina."
+            ],
+            "LLM Pulse has not analyzed the content of this page yet.": [
+                "O LLM Pulse ainda n\u00e3o analisou o conte\u00fado desta p\u00e1gina."
+            ],
+            "This page names your brand: AI answers that cite it can mention you.": [
+                "Esta p\u00e1gina menciona a sua marca: as respostas de IA que a citam podem mencionar a sua marca."
+            ],
+            "This page does not name your brand. Answers that cite it may not mention you.": [
+                "Esta p\u00e1gina n\u00e3o menciona a sua marca. As respostas que a citam podem n\u00e3o mencionar a sua marca."
+            ],
+            "Competitors named on this page: %s": [
+                "Concorrentes mencionados nesta p\u00e1gina: %s"
+            ],
+            "Last read by LLM Pulse %s.": [
+                "Lida pela \u00faltima vez pelo LLM Pulse %s."
+            ],
+            "AI crawlers (30 days)": [
+                "Rastreadores de IA (30 dias)"
+            ],
+            "Visits from AI assistants (30 days)": [
+                "Visitas de assistentes de IA (30 dias)"
+            ],
+            "Your role can read AI insights but not run GEO Writer.": [
+                "A sua fun\u00e7\u00e3o pode ver os insights de IA, mas n\u00e3o pode executar o GEO Writer."
+            ],
+            "GEO Writer is analyzing this page (%s). This takes a few minutes.": [
+                "O GEO Writer est\u00e1 a analisar esta p\u00e1gina (%s). Isto demora alguns minutos."
+            ],
+            "Content to add": [
+                "Conte\u00fado a adicionar"
+            ],
+            "Inserted at the end": [
+                "Inserido no fim"
+            ],
+            "Insert into the post": [
+                "Inserir no artigo"
+            ],
+            "Suggested meta description": [
+                "Meta descri\u00e7\u00e3o sugerida"
+            ],
+            "Use as excerpt": [
+                "Usar como excerto"
+            ],
+            "Prompt to win (optional)": [
+                "Prompt a conquistar (opcional)"
+            ],
+            "Use the post title as topic": [
+                "Usar o t\u00edtulo do artigo como t\u00f3pico"
+            ],
+            "Optimize for AI": [
+                "Otimizar para IA"
+            ],
+            "Technical GEO analysis started. Results appear on the Technical GEO page in a few minutes.": [
+                "An\u00e1lise de GEO t\u00e9cnico iniciada. Os resultados aparecem na p\u00e1gina GEO t\u00e9cnico dentro de alguns minutos."
+            ],
+            "Run a technical GEO analysis of this URL": [
+                "Executar uma an\u00e1lise de GEO t\u00e9cnico deste URL"
+            ],
+            "This URL is now tracked in your LLM Pulse URL list.": [
+                "Este URL est\u00e1 agora a ser monitorizado na sua lista de URLs do LLM Pulse."
+            ],
+            "Track this URL in a URL list": [
+                "Monitorizar este URL numa lista de URLs"
+            ],
+            "Updated: %s": [
+                "Atualizado: %s"
+            ],
+            "Annotation added to your LLM Pulse timeline.": [
+                "Anota\u00e7\u00e3o adicionada \u00e0 sua cronologia do LLM Pulse."
+            ],
+            "Mark this change on the LLM Pulse timeline": [
+                "Assinalar esta altera\u00e7\u00e3o na cronologia do LLM Pulse"
+            ],
+            "Cited in %d AI answer": [
+                "Citada em %d resposta de IA",
+                "Citada em %d respostas de IA"
+            ],
+            "Prompts citing this page": [
+                "Prompts que citam esta p\u00e1gina"
+            ],
+            "Brand and competitors on this page": [
+                "Marca e concorrentes nesta p\u00e1gina"
+            ],
+            "AI crawlers and AI visits": [
+                "Rastreadores de IA e visitas provenientes da IA"
+            ],
+            "Optimize for AI (GEO Writer)": [
+                "Otimizar para IA (GEO Writer)"
+            ],
+            "More actions": [
+                "Mais a\u00e7\u00f5es"
+            ]
+        }
+    }
+}

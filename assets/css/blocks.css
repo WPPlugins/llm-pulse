@@ -1,0 +1,16 @@
+.llmpulse-block { font-family: inherit; margin: 1em 0; }
+.llmpulse-block--off { padding: 12px 16px; border: 1px dashed #c3c4c7; border-radius: 8px; color: #646970; font-size: 14px; }
+.llmpulse-badge-block { display: inline-flex; flex-direction: column; align-items: flex-start; gap: 2px; padding: 14px 18px; border-radius: 12px; background: linear-gradient(135deg, #2f00ff, #6e55ff); color: #fff; }
+.llmpulse-badge-block__label { font-size: 12px; text-transform: uppercase; letter-spacing: .06em; opacity: .85; }
+.llmpulse-badge-block__value { font-size: 32px; font-weight: 700; line-height: 1.1; }
+.llmpulse-badge-block__by { font-size: 11px; opacity: .8; }
+.llmpulse-kpis-block { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px; }
+.llmpulse-kpis-block__item { border: 1px solid rgba(0,0,0,.1); border-radius: 10px; padding: 12px 14px; }
+.llmpulse-kpis-block__item span { display: block; font-size: 12px; opacity: .7; }
+.llmpulse-kpis-block__item strong { display: block; font-size: 24px; color: #2f00ff; }
+.llmpulse-sov-block__title, .llmpulse-cited-block__title { font-weight: 700; margin: 0 0 8px; }
+.llmpulse-sov-block__row { display: grid; grid-template-columns: minmax(80px, 160px) 1fr 56px; align-items: center; gap: 8px; margin-bottom: 6px; font-size: 14px; }
+.llmpulse-sov-block__row.is-you span:first-child { font-weight: 700; }
+.llmpulse-sov-block__bar { height: 10px; background: rgba(0,0,0,.07); border-radius: 999px; overflow: hidden; }
+.llmpulse-sov-block__bar i { display: block; height: 100%; border-radius: 999px; }
+.llmpulse-sov-block__row em { font-style: normal; text-align: right; }

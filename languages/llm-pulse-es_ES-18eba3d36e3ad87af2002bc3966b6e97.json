@@ -1,0 +1,78 @@
+{
+    "translation-revision-date": "2026-11-22 19:00+0000",
+    "generator": "WP-CLI\/2.12.0",
+    "source": "assets\/js\/blocks.js",
+    "domain": "messages",
+    "locale_data": {
+        "messages": {
+            "": {
+                "domain": "messages",
+                "lang": "es_ES",
+                "plural-forms": "nplurals=2; plural=(n != 1);"
+            },
+            "Settings": [
+                "Ajustes"
+            ],
+            "Last 7 days": [
+                "\u00daltimos 7 d\u00edas"
+            ],
+            "Last 30 days": [
+                "\u00daltimos 30 d\u00edas"
+            ],
+            "Last 90 days": [
+                "\u00daltimos 90 d\u00edas"
+            ],
+            "Title": [
+                "T\u00edtulo"
+            ],
+            "Share of Voice": [
+                "Share of Voice"
+            ],
+            "Mention Rate": [
+                "Tasa de menci\u00f3n"
+            ],
+            "AI Visibility Score": [
+                "AI Visibility Score"
+            ],
+            "Mentions": [
+                "Menciones"
+            ],
+            "Citations": [
+                "Citaciones"
+            ],
+            "Period": [
+                "Per\u00edodo"
+            ],
+            "AI Visibility badge": [
+                "Insignia de visibilidad en IA"
+            ],
+            "Shows one LLM Pulse metric of your brand.": [
+                "Muestra una m\u00e9trica de LLM Pulse de tu marca."
+            ],
+            "Metric": [
+                "M\u00e9trica"
+            ],
+            "AI visibility KPIs": [
+                "KPI de visibilidad en IA"
+            ],
+            "Mention Rate, AI Visibility Score, Mentions and Citations.": [
+                "Tasa de menci\u00f3n, AI Visibility Score, Menciones y Citaciones."
+            ],
+            "AI Share of Voice": [
+                "Share of Voice en IA"
+            ],
+            "Your Share of Voice against competitors in AI answers.": [
+                "Tu Share of Voice frente a tus competidores en las respuestas de IA."
+            ],
+            "Most cited by AI": [
+                "Lo m\u00e1s citado por la IA"
+            ],
+            "Your articles that AI assistants cite the most.": [
+                "Tus art\u00edculos que m\u00e1s citan los asistentes de IA."
+            ],
+            "Number of articles": [
+                "N\u00famero de art\u00edculos"
+            ]
+        }
+    }
+}

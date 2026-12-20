@@ -1,0 +1,887 @@
+{
+ "_generated": "bin/generate-mcp-routes.py from LLM-Pulse/llmpulse public/openapi.json 1.101.0",
+ "routes": {
+  "DELETE /annotations/{id}": {
+   "args": {
+    "id": "annotation_id"
+   },
+   "tool": "delete_annotation",
+   "write": true
+  },
+  "DELETE /collections/{id}": {
+   "args": {
+    "id": "collection_id"
+   },
+   "tool": "delete_collection",
+   "write": true
+  },
+  "DELETE /competitors/{id}": {
+   "args": {
+    "id": "competitor_id"
+   },
+   "tool": "delete_competitor",
+   "write": true
+  },
+  "DELETE /geo_audits/{id}": {
+   "args": {
+    "id": "audit_id"
+   },
+   "tool": "delete_geo_audit",
+   "write": true
+  },
+  "DELETE /projects/{id}": {
+   "args": {
+    "id": "project_id"
+   },
+   "tool": "delete_project",
+   "write": true
+  },
+  "DELETE /prompts/{id}": {
+   "args": {
+    "id": "prompt_id"
+   },
+   "tool": "delete_prompt",
+   "write": true
+  },
+  "DELETE /team_invitations/{id}": {
+   "args": {
+    "id": "invitation_id"
+   },
+   "tool": "revoke_team_invitation",
+   "write": true
+  },
+  "DELETE /team_members/{id}": {
+   "args": {
+    "id": "member_id"
+   },
+   "tool": "remove_team_member",
+   "write": true
+  },
+  "DELETE /url_lists/{id}": {
+   "args": {
+    "id": "url_list_id"
+   },
+   "tool": "delete_url_list",
+   "write": true
+  },
+  "DELETE /webhooks/{id}": {
+   "args": {
+    "id": "id"
+   },
+   "tool": "delete_webhook_subscription",
+   "write": true
+  },
+  "GET /account": {
+   "args": {},
+   "tool": "get_account_usage",
+   "write": false
+  },
+  "GET /ai_orders": {
+   "args": {},
+   "tool": "get_ai_orders",
+   "write": false
+  },
+  "GET /annotations": {
+   "args": {},
+   "tool": "list_annotations",
+   "write": false
+  },
+  "GET /answers": {
+   "args": {},
+   "tool": "list_answers",
+   "write": false
+  },
+  "GET /answers/{id}": {
+   "args": {
+    "id": "answer_id"
+   },
+   "tool": "get_answer",
+   "write": false
+  },
+  "GET /bing_webmaster/pages": {
+   "args": {},
+   "tool": "get_bing_webmaster_pages",
+   "write": false
+  },
+  "GET /bing_webmaster/queries": {
+   "args": {},
+   "tool": "get_bing_webmaster_queries",
+   "write": false
+  },
+  "GET /bing_webmaster/summary": {
+   "args": {},
+   "tool": "get_bing_webmaster_summary",
+   "write": false
+  },
+  "GET /bing_webmaster/timeseries": {
+   "args": {},
+   "tool": "get_bing_webmaster_timeseries",
+   "write": false
+  },
+  "GET /citation_intelligence/groups": {
+   "args": {},
+   "tool": "list_citation_groups",
+   "write": false
+  },
+  "GET /citation_intelligence/mentions_by_domain": {
+   "args": {},
+   "tool": "get_mentions_by_citing_domain",
+   "write": false
+  },
+  "GET /citation_intelligence/urls/{url_sha256}": {
+   "args": {
+    "url_sha256": "url_sha256"
+   },
+   "tool": "get_cited_url_details",
+   "write": false
+  },
+  "GET /citation_intelligence/urls/{url_sha256}/content": {
+   "args": {
+    "url_sha256": "url_sha256"
+   },
+   "tool": "get_cited_url_content",
+   "write": false
+  },
+  "GET /citation_intelligence/urls/{url_sha256}/occurrences": {
+   "args": {
+    "url_sha256": "url_sha256"
+   },
+   "tool": "list_cited_url_occurrences",
+   "write": false
+  },
+  "GET /cms/content": {
+   "args": {},
+   "tool": "list_cms_content",
+   "write": false
+  },
+  "GET /cms/content/{id}": {
+   "args": {
+    "id": "id"
+   },
+   "tool": "get_cms_content",
+   "write": false
+  },
+  "GET /competitors/suggestions": {
+   "args": {},
+   "tool": "list_competitor_suggestions",
+   "write": false
+  },
+  "GET /custom_reports": {
+   "args": {},
+   "tool": "list_custom_reports",
+   "write": false
+  },
+  "GET /custom_reports/{id}": {
+   "args": {
+    "id": "custom_report_id"
+   },
+   "tool": "get_custom_report",
+   "write": false
+  },
+  "GET /dimensions/ads": {
+   "args": {},
+   "tool": "list_ads",
+   "write": false
+  },
+  "GET /dimensions/agent_bots": {
+   "args": {},
+   "tool": "list_agent_bots",
+   "write": false
+  },
+  "GET /dimensions/all_citations": {
+   "args": {},
+   "tool": "list_all_citations",
+   "write": false
+  },
+  "GET /dimensions/all_mentions": {
+   "args": {},
+   "tool": "list_all_mentions",
+   "write": false
+  },
+  "GET /dimensions/citations": {
+   "args": {},
+   "tool": "list_citations",
+   "write": false
+  },
+  "GET /dimensions/collections": {
+   "args": {},
+   "tool": "list_collections",
+   "write": false
+  },
+  "GET /dimensions/competitor_citations": {
+   "args": {},
+   "tool": "list_competitor_citations",
+   "write": false
+  },
+  "GET /dimensions/competitor_mentions": {
+   "args": {},
+   "tool": "list_competitor_mentions",
+   "write": false
+  },
+  "GET /dimensions/competitors": {
+   "args": {},
+   "tool": "list_competitors",
+   "write": false
+  },
+  "GET /dimensions/competitors/{id}": {
+   "args": {
+    "id": "competitor_id"
+   },
+   "tool": "get_competitor_details",
+   "write": false
+  },
+  "GET /dimensions/local_businesses": {
+   "args": {},
+   "tool": "list_local_businesses",
+   "write": false
+  },
+  "GET /dimensions/locales": {
+   "args": {},
+   "tool": "list_locales",
+   "write": false
+  },
+  "GET /dimensions/mentions": {
+   "args": {},
+   "tool": "list_mentions",
+   "write": false
+  },
+  "GET /dimensions/models": {
+   "args": {},
+   "tool": "list_models",
+   "write": false
+  },
+  "GET /dimensions/owned_media": {
+   "args": {},
+   "tool": "list_owned_media",
+   "write": false
+  },
+  "GET /dimensions/owned_media/citing_prompts": {
+   "args": {},
+   "tool": "list_owned_media_citing_prompts",
+   "write": false
+  },
+  "GET /dimensions/owned_media/summary": {
+   "args": {},
+   "tool": "get_owned_media_summary",
+   "write": false
+  },
+  "GET /dimensions/projects": {
+   "args": {},
+   "tool": "list_projects",
+   "write": false
+  },
+  "GET /dimensions/projects/{id}": {
+   "args": {
+    "id": "project_id"
+   },
+   "tool": "get_project_details",
+   "write": false
+  },
+  "GET /dimensions/prompt_executions": {
+   "args": {},
+   "tool": "list_prompt_executions",
+   "write": false
+  },
+  "GET /dimensions/prompts": {
+   "args": {},
+   "tool": "list_prompts",
+   "write": false
+  },
+  "GET /dimensions/query_fan_outs": {
+   "args": {},
+   "tool": "list_query_fan_outs",
+   "write": false
+  },
+  "GET /dimensions/reddit": {
+   "args": {},
+   "tool": "list_reddit_citations",
+   "write": false
+  },
+  "GET /dimensions/sentiments": {
+   "args": {},
+   "tool": "list_sentiments",
+   "write": false
+  },
+  "GET /dimensions/shopping": {
+   "args": {},
+   "tool": "list_shopping_products",
+   "write": false
+  },
+  "GET /dimensions/sources": {
+   "args": {},
+   "tool": "list_sources",
+   "write": false
+  },
+  "GET /dimensions/tags": {
+   "args": {},
+   "tool": "list_tags",
+   "write": false
+  },
+  "GET /geo_alerts": {
+   "args": {},
+   "tool": "list_geo_alerts",
+   "write": false
+  },
+  "GET /geo_audits": {
+   "args": {},
+   "tool": "list_geo_audits",
+   "write": false
+  },
+  "GET /geo_audits/{geo_audit_id}/issues": {
+   "args": {
+    "geo_audit_id": "audit_id"
+   },
+   "tool": "list_geo_audit_issues",
+   "write": false
+  },
+  "GET /geo_audits/{geo_audit_id}/runs": {
+   "args": {
+    "geo_audit_id": "audit_id"
+   },
+   "tool": "list_geo_audit_runs",
+   "write": false
+  },
+  "GET /geo_audits/{geo_audit_id}/runs/{sequence}": {
+   "args": {
+    "geo_audit_id": "audit_id",
+    "sequence": "sequence"
+   },
+   "tool": "get_geo_audit_run",
+   "write": false
+  },
+  "GET /geo_audits/{geo_audit_id}/runs/{sequence}/findings": {
+   "args": {
+    "geo_audit_id": "audit_id",
+    "sequence": "sequence"
+   },
+   "tool": "list_geo_audit_findings",
+   "write": false
+  },
+  "GET /geo_audits/{id}": {
+   "args": {
+    "id": "audit_id"
+   },
+   "tool": "get_geo_audit",
+   "write": false
+  },
+  "GET /geo_audits/{id}/comparison": {
+   "args": {
+    "id": "audit_id"
+   },
+   "tool": "compare_geo_audit_runs",
+   "write": false
+  },
+  "GET /intelligence_tasks": {
+   "args": {},
+   "tool": "list_intelligence_tasks",
+   "write": false
+  },
+  "GET /intelligence_tasks/{id}": {
+   "args": {
+    "id": "task_id"
+   },
+   "tool": "get_intelligence_task",
+   "write": false
+  },
+  "GET /metrics/agent_traffic": {
+   "args": {},
+   "tool": "get_agent_traffic",
+   "write": false
+  },
+  "GET /metrics/ai_traffic": {
+   "args": {},
+   "tool": "get_ai_traffic",
+   "write": false
+  },
+  "GET /metrics/prompt_summary": {
+   "args": {},
+   "tool": "get_prompt_summary",
+   "write": false
+  },
+  "GET /metrics/sov": {
+   "args": {},
+   "tool": "get_sov",
+   "write": false
+  },
+  "GET /metrics/summary": {
+   "args": {},
+   "tool": "get_summary",
+   "write": false
+  },
+  "GET /metrics/timeseries": {
+   "args": {},
+   "tool": "get_timeseries",
+   "write": false
+  },
+  "GET /metrics/top_sources": {
+   "args": {},
+   "tool": "get_top_sources",
+   "write": false
+  },
+  "GET /project_drafts/{id}": {
+   "args": {
+    "id": "draft_id"
+   },
+   "tool": "get_project_draft",
+   "write": true
+  },
+  "GET /projects/{id}/owned_media": {
+   "args": {
+    "id": "project_id"
+   },
+   "tool": "get_owned_media_profiles",
+   "write": false
+  },
+  "GET /prompt_generations/{id}": {
+   "args": {
+    "id": "generation_id"
+   },
+   "tool": "get_prompt_generation",
+   "write": false
+  },
+  "GET /recommendations": {
+   "args": {},
+   "tool": "list_recommendations",
+   "write": false
+  },
+  "GET /recommendations/{id}": {
+   "args": {
+    "id": "recommendation_id"
+   },
+   "tool": "get_recommendation",
+   "write": false
+  },
+  "GET /reports/ai_model_insights/ai_overview_results": {
+   "args": {},
+   "tool": "get_ai_overview_results",
+   "write": false
+  },
+  "GET /reports/ai_model_insights/declined_answers": {
+   "args": {},
+   "tool": "get_declined_answers",
+   "write": false
+  },
+  "GET /reports/ai_model_insights/position_distribution": {
+   "args": {},
+   "tool": "get_ai_model_position_distribution",
+   "write": false
+  },
+  "GET /reports/ai_model_insights/summary": {
+   "args": {},
+   "tool": "get_ai_model_summary",
+   "write": false
+  },
+  "GET /reports/sentiment/tags": {
+   "args": {},
+   "tool": "get_sentiment_tags",
+   "write": false
+  },
+  "GET /reports/sentiment/topics": {
+   "args": {},
+   "tool": "get_sentiment_topics",
+   "write": false
+  },
+  "GET /reputation/reports": {
+   "args": {},
+   "tool": "list_reputation_reports",
+   "write": false
+  },
+  "GET /reputation/reports/{id}": {
+   "args": {
+    "id": "report_id"
+   },
+   "tool": "get_reputation_report",
+   "write": false
+  },
+  "GET /search_console/ai_visibility_gaps": {
+   "args": {},
+   "tool": "get_search_console_ai_visibility_gaps",
+   "write": false
+  },
+  "GET /search_console/brand_split": {
+   "args": {},
+   "tool": "get_search_console_brand_split",
+   "write": false
+  },
+  "GET /search_console/cannibalization": {
+   "args": {},
+   "tool": "get_search_console_cannibalization",
+   "write": false
+  },
+  "GET /search_console/decay": {
+   "args": {},
+   "tool": "get_search_console_decay",
+   "write": false
+  },
+  "GET /search_console/opportunities": {
+   "args": {},
+   "tool": "get_search_console_opportunities",
+   "write": false
+  },
+  "GET /search_console/pages": {
+   "args": {},
+   "tool": "get_search_console_pages",
+   "write": false
+  },
+  "GET /search_console/properties": {
+   "args": {},
+   "tool": "list_search_console_properties",
+   "write": false
+  },
+  "GET /search_console/queries": {
+   "args": {},
+   "tool": "get_search_console_queries",
+   "write": false
+  },
+  "GET /search_console/rows": {
+   "args": {},
+   "tool": "get_search_console_rows",
+   "write": false
+  },
+  "GET /search_console/summary": {
+   "args": {},
+   "tool": "get_search_console_summary",
+   "write": false
+  },
+  "GET /search_console/timeseries": {
+   "args": {},
+   "tool": "get_search_console_timeseries",
+   "write": false
+  },
+  "GET /sentiments": {
+   "args": {},
+   "tool": "list_detailed_sentiments",
+   "write": false
+  },
+  "GET /studies": {
+   "args": {},
+   "tool": "list_studies",
+   "write": false
+  },
+  "GET /studies/{id}": {
+   "args": {
+    "id": "study_id"
+   },
+   "tool": "get_study",
+   "write": false
+  },
+  "GET /studies/{id}/reports/{report_id}": {
+   "args": {
+    "id": "study_id",
+    "report_id": "report_id"
+   },
+   "tool": "get_study_report",
+   "write": false
+  },
+  "GET /suggested_prompts": {
+   "args": {},
+   "tool": "list_suggested_prompts",
+   "write": false
+  },
+  "GET /team_invitations": {
+   "args": {},
+   "tool": "list_team_invitations",
+   "write": false
+  },
+  "GET /team_members": {
+   "args": {},
+   "tool": "list_team_members",
+   "write": false
+  },
+  "GET /technical_geo_reports": {
+   "args": {},
+   "tool": "list_technical_geo_reports",
+   "write": false
+  },
+  "GET /technical_geo_reports/{id}": {
+   "args": {
+    "id": "report_id"
+   },
+   "tool": "get_technical_geo_report",
+   "write": false
+  },
+  "GET /url_lists": {
+   "args": {},
+   "tool": "list_url_lists",
+   "write": false
+  },
+  "GET /url_lists/{id}": {
+   "args": {
+    "id": "url_list_id"
+   },
+   "tool": "get_url_list",
+   "write": false
+  },
+  "GET /web_analytics/schema": {
+   "args": {},
+   "tool": "get_web_analytics_schema",
+   "write": false
+  },
+  "GET /webhooks": {
+   "args": {},
+   "tool": "list_webhook_subscriptions",
+   "write": false
+  },
+  "GET /webhooks/sample/{event_type}": {
+   "args": {
+    "event_type": "event_type"
+   },
+   "tool": "get_webhook_sample",
+   "write": false
+  },
+  "PATCH /annotations/{id}": {
+   "args": {
+    "id": "annotation_id"
+   },
+   "tool": "update_annotation",
+   "write": true
+  },
+  "PATCH /collections/{id}": {
+   "args": {
+    "id": "collection_id"
+   },
+   "tool": "update_collection",
+   "write": true
+  },
+  "PATCH /competitors/{id}": {
+   "args": {
+    "id": "competitor_id"
+   },
+   "tool": "update_competitor",
+   "write": true
+  },
+  "PATCH /geo_audits/{geo_audit_id}/issues/{id}": {
+   "args": {
+    "geo_audit_id": "audit_id",
+    "id": "issue_id"
+   },
+   "tool": "update_geo_audit_issue",
+   "write": true
+  },
+  "PATCH /geo_audits/{id}": {
+   "args": {
+    "id": "audit_id"
+   },
+   "tool": "update_geo_audit",
+   "write": true
+  },
+  "PATCH /intelligence_tasks/{id}": {
+   "args": {
+    "id": "task_id"
+   },
+   "tool": "update_intelligence_task_content",
+   "write": true
+  },
+  "PATCH /project_drafts/{id}": {
+   "args": {
+    "id": "draft_id"
+   },
+   "tool": "update_project_draft",
+   "write": true
+  },
+  "PATCH /projects/{id}": {
+   "args": {
+    "id": "project_id"
+   },
+   "tool": "update_project",
+   "write": true
+  },
+  "PATCH /projects/{id}/owned_media": {
+   "args": {
+    "id": "project_id"
+   },
+   "tool": "update_owned_media_profiles",
+   "write": true
+  },
+  "PATCH /prompts/{id}": {
+   "args": {
+    "id": "prompt_id"
+   },
+   "tool": "update_prompt_categorization",
+   "write": true
+  },
+  "PATCH /recommendations/{id}/items/{item_id}": {
+   "args": {
+    "id": "recommendation_id",
+    "item_id": "item_id"
+   },
+   "tool": "update_recommendation_item",
+   "write": true
+  },
+  "PATCH /technical_geo_reports/{id}/content": {
+   "args": {
+    "id": "report_id"
+   },
+   "tool": "update_technical_geo_report_content",
+   "write": true
+  },
+  "PATCH /url_lists/{id}": {
+   "args": {
+    "id": "url_list_id"
+   },
+   "tool": "update_url_list",
+   "write": true
+  },
+  "POST /annotations": {
+   "args": {},
+   "tool": "create_annotation",
+   "write": true
+  },
+  "POST /collections": {
+   "args": {},
+   "tool": "create_collection",
+   "write": true
+  },
+  "POST /competitors": {
+   "args": {},
+   "tool": "create_competitor",
+   "write": true
+  },
+  "POST /custom_reports/{id}/send": {
+   "args": {
+    "id": "custom_report_id"
+   },
+   "tool": "send_custom_report",
+   "write": true
+  },
+  "POST /geo_audits": {
+   "args": {},
+   "tool": "create_geo_audit",
+   "write": true
+  },
+  "POST /geo_audits/{geo_audit_id}/runs": {
+   "args": {
+    "geo_audit_id": "audit_id"
+   },
+   "tool": "run_geo_audit",
+   "write": true
+  },
+  "POST /intelligence_tasks": {
+   "args": {},
+   "tool": "create_intelligence_task",
+   "write": true
+  },
+  "POST /intelligence_tasks/{id}/revert": {
+   "args": {
+    "id": "task_id"
+   },
+   "tool": "revert_intelligence_task_content",
+   "write": true
+  },
+  "POST /intelligence_tasks/{id}/send_to_cms": {
+   "args": {
+    "id": "task_id"
+   },
+   "tool": "send_intelligence_task_to_cms",
+   "write": true
+  },
+  "POST /project_drafts": {
+   "args": {},
+   "tool": "start_project_draft",
+   "write": true
+  },
+  "POST /project_drafts/{id}/finalize": {
+   "args": {
+    "id": "draft_id"
+   },
+   "tool": "finalize_project_draft",
+   "write": true
+  },
+  "POST /projects": {
+   "args": {},
+   "tool": "create_project",
+   "write": true
+  },
+  "POST /prompt_generations": {
+   "args": {},
+   "tool": "generate_prompt_suggestions",
+   "write": true
+  },
+  "POST /prompts": {
+   "args": {},
+   "tool": "create_prompts",
+   "write": true
+  },
+  "POST /prompts/assign_tags": {
+   "args": {},
+   "tool": "assign_prompt_tags",
+   "write": true
+  },
+  "POST /prompts/import": {
+   "args": {},
+   "tool": "import_prompts",
+   "write": true
+  },
+  "POST /prompts/remove_tags": {
+   "args": {},
+   "tool": "remove_prompt_tags",
+   "write": true
+  },
+  "POST /recommendations": {
+   "args": {},
+   "tool": "launch_recommendations",
+   "write": true
+  },
+  "POST /reputation/reports": {
+   "args": {},
+   "tool": "create_reputation_report",
+   "write": true
+  },
+  "POST /suggested_prompts/accept": {
+   "args": {},
+   "tool": "accept_suggested_prompts",
+   "write": true
+  },
+  "POST /suggested_prompts/reject": {
+   "args": {},
+   "tool": "reject_suggested_prompts",
+   "write": true
+  },
+  "POST /team_invitations": {
+   "args": {},
+   "tool": "invite_team_member",
+   "write": true
+  },
+  "POST /technical_geo_reports": {
+   "args": {},
+   "tool": "create_technical_geo_report",
+   "write": true
+  },
+  "POST /technical_geo_reports/{id}/revert_content": {
+   "args": {
+    "id": "report_id"
+   },
+   "tool": "revert_technical_geo_report_content",
+   "write": true
+  },
+  "POST /url_lists": {
+   "args": {},
+   "tool": "create_url_list",
+   "write": true
+  },
+  "POST /url_lists/{id}/entries": {
+   "args": {
+    "id": "url_list_id"
+   },
+   "tool": "add_url_list_entries",
+   "write": true
+  },
+  "POST /url_lists/{id}/entries/remove": {
+   "args": {
+    "id": "url_list_id"
+   },
+   "tool": "remove_url_list_entries",
+   "write": true
+  },
+  "POST /web_analytics/query": {
+   "args": {},
+   "tool": "query_web_analytics",
+   "write": false
+  },
+  "POST /webhooks": {
+   "args": {},
+   "tool": "create_webhook_subscription",
+   "write": true
+  }
+ }
+}

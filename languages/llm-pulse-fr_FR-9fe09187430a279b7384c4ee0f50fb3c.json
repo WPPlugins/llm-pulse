@@ -1,0 +1,109 @@
+{
+    "translation-revision-date": "2026-11-22 18:45+0000",
+    "generator": "WP-CLI\/2.12.0",
+    "source": "assets\/js\/seo-panel.js",
+    "domain": "messages",
+    "locale_data": {
+        "messages": {
+            "": {
+                "domain": "messages",
+                "lang": "fr_FR",
+                "plural-forms": "nplurals=2; plural=(n > 1);"
+            },
+            "Remove": [
+                "Retirer"
+            ],
+            "Insert a template\u2026": [
+                "Ins\u00e9rer un mod\u00e8le\u2026"
+            ],
+            "SEO title": [
+                "Titre SEO"
+            ],
+            "Meta description": [
+                "M\u00e9ta description"
+            ],
+            "This is not valid JSON: %s": [
+                "JSON non valide\u00a0: %s"
+            ],
+            "Every item needs a \"@type\" (for example \"FAQPage\").": [
+                "Chaque \u00e9l\u00e9ment doit avoir un \"@type\" (par exemple \"FAQPage\")."
+            ],
+            "Google Rich Results Test": [
+                "Test des r\u00e9sultats enrichis de Google"
+            ],
+            "SEO (LLM Pulse)": [
+                "SEO (LLM Pulse)"
+            ],
+            "Focus keyphrase or target prompt": [
+                "Requ\u00eate cible ou prompt cible"
+            ],
+            "Hide from search engines (noindex)": [
+                "Masquer aux moteurs de recherche (noindex)"
+            ],
+            "Do not follow links (nofollow)": [
+                "Ne pas suivre les liens (nofollow)"
+            ],
+            "Canonical URL": [
+                "URL canonique"
+            ],
+            "Empty: the featured image.": [
+                "Vide\u00a0: l\u2019image mise en avant."
+            ],
+            "Structured data type": [
+                "Type de donn\u00e9es structur\u00e9es"
+            ],
+            "Custom structured data": [
+                "Donn\u00e9es structur\u00e9es personnalis\u00e9es"
+            ],
+            "Empty: a fallback is used": [
+                "Vide\u00a0: une valeur de repli est utilis\u00e9e"
+            ],
+            "A bit short": [
+                "Texte un peu court"
+            ],
+            "May be cut in search results": [
+                "Risque de troncature dans les r\u00e9sultats de recherche"
+            ],
+            "Good length": [
+                "Bonne longueur"
+            ],
+            "Pick one of the prompts you track in LLM Pulse, or type a keyphrase.": [
+                "Choisissez l\u2019un des prompts que vous suivez dans LLM Pulse, ou saisissez une requ\u00eate cible."
+            ],
+            "The keyphrase or question this page should win.": [
+                "La requ\u00eate ou la question que cette page doit gagner."
+            ],
+            "Search engines will pick text from the page.": [
+                "Les moteurs de recherche choisiront un extrait de la page."
+            ],
+            "Search result preview": [
+                "Aper\u00e7u dans les r\u00e9sultats de recherche"
+            ],
+            "Share image": [
+                "Image de partage"
+            ],
+            "Replace image": [
+                "Remplacer l\u2019image"
+            ],
+            "Choose image": [
+                "Choisir une image"
+            ],
+            "Image #%d": [
+                "Image n\u00b0\u00a0%d"
+            ],
+            "Replace the current JSON-LD with this template?": [
+                "Remplacer le JSON-LD actuel par ce mod\u00e8le\u202f?"
+            ],
+            "Variables: %s.": [
+                "Variables\u00a0: %s."
+            ],
+            "Variables: %s. Invalid JSON is not saved.": [
+                "Variables\u00a0: %s. Le JSON non valide n\u2019est pas enregistr\u00e9."
+            ],
+            "%1$d \/ %2$d character. %3$s": [
+                "%1$d \/ %2$d caract\u00e8re. %3$s",
+                "%1$d \/ %2$d caract\u00e8res. %3$s"
+            ]
+        }
+    }
+}
